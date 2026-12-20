@@ -1,13 +1,11 @@
 {
-  "name": "Wmpa",
-  "short_name": "Wmpa",
-  "description": "Warnas my pity archive",
+  "name": "WMPA Pity Archive",
+  "short_name": "WMPA",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#050811",
+  "background_color": "#060a12",
   "theme_color": "#060a12",
   "icons": [
     {
@@ -21,12 +19,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
